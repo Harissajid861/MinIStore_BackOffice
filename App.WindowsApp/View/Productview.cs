@@ -26,7 +26,7 @@ namespace App.WindowsApp.Views
             service = _ser;
             InitializeComponent();
 
-            //dgvProducts.AutoGenerateColumns = false;
+            dgvProducts.AutoGenerateColumns = false;
 
 
             dgvProducts.DataSource = dgvBindingSource;
