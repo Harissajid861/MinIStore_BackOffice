@@ -1,5 +1,4 @@
-﻿//using App.WinForms.View;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -9,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using App.Core.Services;
+using App.WindowsApp.View;
 using App.WindowsApp.Views;
 
 namespace App.Windows.Forms
@@ -23,6 +23,7 @@ namespace App.Windows.Forms
         private readonly Color NavActiveFore = Color.Black;
 
         InMemoryProductService _productService = new InMemoryProductService();
+        InMemoryCustomerService _customerService = new InMemoryCustomerService();
         private readonly Dictionary<Type, UserControl> _views = new Dictionary<Type, UserControl>();
         public MainForm()
         {
@@ -31,7 +32,8 @@ namespace App.Windows.Forms
 
         private void MainForm_Load(object sender, EventArgs e)
         {
-
+            ShowView(() => new DashboardView());
+             SetActiveNavButton(btndashbord);
         }
 
 
@@ -65,6 +67,11 @@ namespace App.Windows.Forms
         {
             ShowView(() => new Productview(_productService));
 
+        }
+
+        private void btnCustomer_Click(object sender, EventArgs e)
+        {
+            ShowView(() => new CustomerView(_customerService));
         }
 
         private void ShowView<T>(Func<T> factory) where T : UserControl

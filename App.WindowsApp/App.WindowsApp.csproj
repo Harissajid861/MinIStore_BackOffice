@@ -13,9 +13,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Update="Forms\MainForm.cs">
+    <Compile Update="Forms\CustomerForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\MainForm.cs" />
     <Compile Update="Properties\Resources.Designer.cs">
       <DesignTime>True</DesignTime>
       <AutoGen>True</AutoGen>
@@ -24,9 +25,7 @@
     <Compile Update="View\DashboardView.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Update="View\Productview.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
+    <Compile Update="View\ProductView.cs" />
   </ItemGroup>
 
   <ItemGroup>

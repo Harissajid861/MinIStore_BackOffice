@@ -8,16 +8,17 @@ using System.Text;
 
 namespace App.Core.Services
 {
-    public class InMemoryProductService : IProductService   
+    public class InMemoryProductService : IProductService
     {
         private List<Product> products;
 
-        public InMemoryProductService() {
-        
+        public InMemoryProductService()
+        {
+
             products = new List<Product>();
             GenerateFakeProducts();
-        
-        
+
+
         }
 
         public Product Add(Product product)
@@ -76,17 +77,17 @@ namespace App.Core.Services
         }
 
         public List<Product> GetAll()
-            {
+        {
             return products.OrderBy(p => p.Name).ToList();
         }
 
         public List<Product> Search(string text, ProductCategoryEnum? category, ProductStatusEnum? status)
         {
             List<Product> _filtered = products.ToList();
-            
-           _filtered = _filtered.Where(products => products.Name.Contains(text)).ToList();
 
-            if(category is not null)
+            _filtered = _filtered.Where(products => products.Name.Contains(text)).ToList();
+
+            if (category is not null)
             {
                 _filtered = _filtered.Where(p => p.Category == category).ToList();
 
@@ -99,8 +100,8 @@ namespace App.Core.Services
             }
             return _filtered;
         }
-           
-        
+
+
 
         public void GenerateFakeProducts()
         {
@@ -133,3 +134,6 @@ namespace App.Core.Services
     }
 
 }
+
+
+

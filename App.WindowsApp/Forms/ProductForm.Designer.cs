@@ -64,6 +64,7 @@
             pnlContainer.Name = "pnlContainer";
             pnlContainer.Size = new Size(1099, 559);
             pnlContainer.TabIndex = 0;
+            pnlContainer.Paint += pnlContainer_Paint;
             // 
             // pnltoolstrip
             // 
@@ -266,6 +267,7 @@
             StartPosition = FormStartPosition.CenterParent;
             Text = "ProductForm";
             FormClosing += ProductForm_FormClosing;
+            Load += ProductForm_Load;
             pnlContainer.ResumeLayout(false);
             pnltoolstrip.ResumeLayout(false);
             pnltoolstrip.PerformLayout();

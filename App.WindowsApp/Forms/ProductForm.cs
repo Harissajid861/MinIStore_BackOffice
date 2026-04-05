@@ -48,15 +48,31 @@ namespace App.WindowsApp.Forms
                 btnsave.Visible = false;
             }
 
-            if (mode == ProductFormModeEnum.Edit || mode == ProductFormModeEnum.View)
-            {
-                txtid.Text = p.Id;
-                txtname.Text = p.Name;
-                cmbcategory.SelectedItem = p.Category;
-                cmbstatus.SelectedItem = p.Status;
-                nudprice.Value = p.Price;
-                nudstock.Value = p.Stock;
-            }
+            //if (mode == ProductFormModeEnum.Edit || mode == ProductFormModeEnum.View)
+            //{
+            //    txtid.Text = p.Id;
+            //    txtname.Text = p.Name;
+            //    cmbcategory.SelectedItem = p.Category;
+            //    cmbstatus.SelectedItem = p.Status;
+            //    nudprice.Value = p.Price;
+            //    nudstock.Value = p.Stock;
+            //}
+
+
+
+            //if ((mode == ProductFormModeEnum.Edit || mode == ProductFormModeEnum.View) && p != null)
+            //{
+            //    txtid.Text = p.Id;
+            //    txtname.Text = p.Name;
+            //    //cmbcategory.SelectedItem = p.Category;
+            //    //cmbstatus.SelectedItem = p.Status;
+
+            //    cmbcategory.SelectedItem = (ProductCategoryEnum)p.Category;
+            //    cmbstatus.SelectedItem = (ProductStatusEnum)p.Status;
+
+            //    nudprice.Value = p.Price;
+            //    nudstock.Value = p.Stock;
+            //}
 
         }
 
@@ -101,12 +117,30 @@ namespace App.WindowsApp.Forms
 
         private void ProductForm_FormClosing(object sender, FormClosingEventArgs e)
         {
-           
+
         }
 
         private void btncancel_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void pnlContainer_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+        // load func added
+        private void ProductForm_Load(object sender, EventArgs e)
+        {
+            if ((_mode == ProductFormModeEnum.Edit || _mode == ProductFormModeEnum.View) && _product != null)
+            {
+                txtid.Text = _product.Id;
+                txtname.Text = _product.Name;
+                cmbcategory.SelectedItem = _product.Category;
+                cmbstatus.SelectedItem = _product.Status;
+                nudprice.Value = _product.Price;
+                nudstock.Value = _product.Stock;
+            }
         }
     }
 }

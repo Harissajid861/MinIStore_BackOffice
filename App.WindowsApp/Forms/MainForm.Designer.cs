@@ -44,6 +44,7 @@
             statusStrip1 = new StatusStrip();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
             pnlContainer = new Panel();
+            btnCustomer = new Button();
             pnlheader.SuspendLayout();
             flpright.SuspendLayout();
             flpleft.SuspendLayout();
@@ -126,6 +127,7 @@
             // flowLayoutPanel2
             // 
             flowLayoutPanel2.Controls.Add(btndashbord);
+            flowLayoutPanel2.Controls.Add(btnCustomer);
             flowLayoutPanel2.Controls.Add(btnorders);
             flowLayoutPanel2.Controls.Add(btnproducts);
             flowLayoutPanel2.Controls.Add(btnlogs);
@@ -157,7 +159,7 @@
             btnorders.FlatAppearance.BorderSize = 0;
             btnorders.FlatStyle = FlatStyle.Flat;
             btnorders.ImageAlign = ContentAlignment.MiddleLeft;
-            btnorders.Location = new Point(3, 62);
+            btnorders.Location = new Point(3, 116);
             btnorders.Margin = new Padding(3, 4, 3, 4);
             btnorders.Name = "btnorders";
             btnorders.Size = new Size(194, 46);
@@ -170,7 +172,7 @@
             btnproducts.FlatAppearance.BorderSize = 0;
             btnproducts.FlatStyle = FlatStyle.Flat;
             btnproducts.ImageAlign = ContentAlignment.MiddleLeft;
-            btnproducts.Location = new Point(3, 116);
+            btnproducts.Location = new Point(3, 170);
             btnproducts.Margin = new Padding(3, 4, 3, 4);
             btnproducts.Name = "btnproducts";
             btnproducts.Size = new Size(197, 45);
@@ -184,7 +186,7 @@
             btnlogs.FlatAppearance.BorderSize = 0;
             btnlogs.FlatStyle = FlatStyle.Flat;
             btnlogs.ImageAlign = ContentAlignment.MiddleLeft;
-            btnlogs.Location = new Point(3, 169);
+            btnlogs.Location = new Point(3, 223);
             btnlogs.Margin = new Padding(3, 4, 3, 4);
             btnlogs.Name = "btnlogs";
             btnlogs.Size = new Size(197, 65);
@@ -197,7 +199,7 @@
             btnsetting.FlatAppearance.BorderSize = 0;
             btnsetting.FlatStyle = FlatStyle.Flat;
             btnsetting.ImageAlign = ContentAlignment.MiddleLeft;
-            btnsetting.Location = new Point(3, 242);
+            btnsetting.Location = new Point(3, 296);
             btnsetting.Margin = new Padding(3, 4, 3, 4);
             btnsetting.Name = "btnsetting";
             btnsetting.Size = new Size(197, 54);
@@ -230,6 +232,20 @@
             pnlContainer.Size = new Size(1088, 704);
             pnlContainer.TabIndex = 4;
             pnlContainer.Click += btndashbord_Click;
+            // 
+            // btnCustomer
+            // 
+            btnCustomer.FlatAppearance.BorderSize = 0;
+            btnCustomer.FlatStyle = FlatStyle.Flat;
+            btnCustomer.ImageAlign = ContentAlignment.MiddleLeft;
+            btnCustomer.Location = new Point(3, 62);
+            btnCustomer.Margin = new Padding(3, 4, 3, 4);
+            btnCustomer.Name = "btnCustomer";
+            btnCustomer.Size = new Size(194, 46);
+            btnCustomer.TabIndex = 5;
+            btnCustomer.Text = "Customer";
+            btnCustomer.UseVisualStyleBackColor = true;
+            btnCustomer.Click += btnCustomer_Click;
             // 
             // MainForm
             // 
@@ -275,5 +291,6 @@
         private System.Windows.Forms.Panel pnlContainer;
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
+        private Button btnCustomer;
     }
 }

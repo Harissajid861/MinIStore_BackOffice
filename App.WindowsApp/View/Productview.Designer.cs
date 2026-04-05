@@ -90,6 +90,7 @@
             toolStrip1.Size = new Size(1095, 27);
             toolStrip1.TabIndex = 0;
             toolStrip1.Text = "toolStrip1";
+            toolStrip1.ItemClicked += toolStrip1_ItemClicked;
             // 
             // tsbEdit
             // 

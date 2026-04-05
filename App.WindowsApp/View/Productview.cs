@@ -114,7 +114,7 @@ namespace App.WindowsApp.Views
             string searchText = txtSearch.Text;
 
             ProductCategoryEnum? selectedCategory = null;
-            if(cmbCategory.SelectedItem != null)
+            if (cmbCategory.SelectedItem != null)
             {
                 if (cmbCategory.SelectedItem.ToString().Equals("--ALL--"))
                 {
@@ -162,7 +162,14 @@ namespace App.WindowsApp.Views
         {
             RefreshGrid();
         }
+
+        private void toolStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        {
+
+        }
     }
 
 }
+
+
 
