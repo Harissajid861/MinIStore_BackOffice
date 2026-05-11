@@ -10,6 +10,8 @@ using System.Windows.Forms;
 using App.Core.Services;
 using App.WindowsApp.View;
 using App.WindowsApp.Views;
+using App.Core.Contracts;
+using System.Configuration;
 
 namespace App.Windows.Forms
 {
@@ -22,12 +24,19 @@ namespace App.Windows.Forms
         private readonly Color NavNormalFore = Color.Black;
         private readonly Color NavActiveFore = Color.Black;
 
-        InMemoryProductService _productService = new InMemoryProductService();
+        String connString;
+
+        //InMemoryProductService _productService = new InMemoryProductService();
+
+        IProductService _productService;
+
         InMemoryCustomerService _customerService = new InMemoryCustomerService();
         private readonly Dictionary<Type, UserControl> _views = new Dictionary<Type, UserControl>();
         public MainForm()
         {
             InitializeComponent();
+            connString = ConfigurationManager.ConnectionStrings["MiniStoreDB"].ConnectionString;
+            _productService = new DBProductService(connString);
         }
 
         private void MainForm_Load(object sender, EventArgs e)
