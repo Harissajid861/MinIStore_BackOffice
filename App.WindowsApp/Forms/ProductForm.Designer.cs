@@ -118,7 +118,7 @@
             // tblform
             // 
             tblform.ColumnCount = 2;
-            tblform.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 15.7894735F));
+            tblform.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 15.78947F));
             tblform.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 84.2105255F));
             tblform.Controls.Add(tblprice, 0, 2);
             tblform.Controls.Add(tblstock, 0, 3);
@@ -136,7 +136,7 @@
             tblform.Location = new Point(0, 0);
             tblform.Name = "tblform";
             tblform.RowCount = 6;
-            tblform.RowStyles.Add(new RowStyle(SizeType.Percent, 16.6666718F));
+            tblform.RowStyles.Add(new RowStyle(SizeType.Percent, 16.66667F));
             tblform.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
             tblform.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
             tblform.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
@@ -204,6 +204,7 @@
             cmbcategory.Name = "cmbcategory";
             cmbcategory.Size = new Size(920, 28);
             cmbcategory.TabIndex = 1;
+            cmbcategory.SelectedIndexChanged += cmbcategory_SelectedIndexChanged;
             // 
             // txtname
             // 

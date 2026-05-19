@@ -142,5 +142,10 @@ namespace App.WindowsApp.Forms
                 nudstock.Value = _product.Stock;
             }
         }
+
+        private void cmbcategory_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

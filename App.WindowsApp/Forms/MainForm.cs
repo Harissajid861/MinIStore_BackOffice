@@ -30,13 +30,14 @@ namespace App.Windows.Forms
 
         IProductService _productService;
 
-        InMemoryCustomerService _customerService = new InMemoryCustomerService();
+        ICustomerService _customerService;
         private readonly Dictionary<Type, UserControl> _views = new Dictionary<Type, UserControl>();
         public MainForm()
         {
             InitializeComponent();
             connString = ConfigurationManager.ConnectionStrings["MiniStoreDB"].ConnectionString;
             _productService = new DBProductService(connString);
+            _customerService = new DBCustomerService(connString);
         }
 
         private void MainForm_Load(object sender, EventArgs e)

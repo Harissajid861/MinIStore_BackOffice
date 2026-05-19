@@ -210,7 +210,7 @@
             // ColPhone
             // 
             ColPhone.DataPropertyName = "Phone";
-            ColPhone.HeaderText = "Phone";
+            ColPhone.HeaderText = "Email";
             ColPhone.MinimumWidth = 6;
             ColPhone.Name = "ColPhone";
             ColPhone.ReadOnly = true;
@@ -218,7 +218,7 @@
             // ColEmail
             // 
             ColEmail.DataPropertyName = "Email";
-            ColEmail.HeaderText = "Email";
+            ColEmail.HeaderText = "Phone";
             ColEmail.MinimumWidth = 6;
             ColEmail.Name = "ColEmail";
             ColEmail.ReadOnly = true;

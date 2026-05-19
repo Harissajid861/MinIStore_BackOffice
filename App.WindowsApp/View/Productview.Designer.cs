@@ -116,6 +116,7 @@
             tsbview.ImageTransparentColor = Color.Magenta;
             tsbview.Name = "tsbview";
             tsbview.Size = new Size(65, 24);
+            this.tsbview.Click += new System.EventHandler(this.tsbView_Click);
             tsbview.Text = "View";
             tsbview.Click += tsbView_Click;
             // 
@@ -125,6 +126,7 @@
             tsbdel.ImageTransparentColor = Color.Magenta;
             tsbdel.Name = "tsbdel";
             tsbdel.Size = new Size(77, 24);
+            this.tsbdel.Click += new System.EventHandler(this.tsbdel_Click);
             tsbdel.Text = "Delete";
             // 
             // toolStripSeparator1
@@ -138,6 +140,7 @@
             tsbrefresh.ImageTransparentColor = Color.Magenta;
             tsbrefresh.Name = "tsbrefresh";
             tsbrefresh.Size = new Size(82, 24);
+            this.tsbrefresh.Click += new System.EventHandler(this.tsbrefresh_Click);
             tsbrefresh.Text = "Refresh";
             // 
             // tblfilter
